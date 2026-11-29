@@ -4,7 +4,7 @@
   "version": "1.0.1",
   "description": "Quote, prepare and track USPS Certified Mail letters with optional electronic Return Receipt.",
   "author": {
-    "name": "Legitimate LLC",
+    "name": "Certified Mail Sender",
     "url": "https://certifiedmailsender.com"
   },
   "homepage": "https://certifiedmailsender.com/assistants",
@@ -19,7 +19,7 @@
         "displayName": "Certified Mail Sender",
         "shortDescription": "Prepare and track USPS letters",
         "longDescription": "Prepare domestic USPS Certified Mail from text or a PDF, review the draft, and follow USPS tracking. The sender checks the exact print preview and pays on Certified Mail Sender. When USPS supplies the signed electronic Return Receipt, the sender can get it through the private letter record. Every letter is screened before printing.",
-        "developerName": "Legitimate LLC",
+        "developerName": "Certified Mail Sender",
         "category": "Productivity",
         "capabilities": [
           "Quote and prepare a letter",

@@ -1,6 +1,6 @@
 {
   "name": "legitimate-apps",
-  "interface": { "displayName": "Legitimate LLC" },
+  "interface": { "displayName": "Certified Mail Sender" },
   "plugins": [
     {
       "name": "certified-mail-sender",

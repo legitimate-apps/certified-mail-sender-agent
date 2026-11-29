@@ -1,7 +1,7 @@
 {
   "name": "legitimate-apps",
-  "owner": { "name": "Legitimate LLC" },
-  "metadata": { "description": "Plugins from Legitimate LLC." },
+  "owner": { "name": "Certified Mail Sender" },
+  "metadata": { "description": "Plugins from Certified Mail Sender." },
   "plugins": [
     {
       "name": "certified-mail-sender",
