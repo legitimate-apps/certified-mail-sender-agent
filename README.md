@@ -1,5 +1,7 @@
 # Certified Mail Sender for agents
 
+> **This server has moved to MailmanAPI.** New setups should connect to `https://mailmanapi.com/mcp` (MCP Registry: `com.mailmanapi/usps-certified-mail-letters`) or start at https://mailmanapi.com. The old URL below still answers, so existing setups keep working. This repository is archived.
+
 Prepare and track US domestic USPS Certified Mail from text or a PDF. The person reviews the print preview and pays on a private page. Agents can check USPS tracking and retrieve the signed electronic Return Receipt PDF when USPS supplies one.
 
 ## Tools
